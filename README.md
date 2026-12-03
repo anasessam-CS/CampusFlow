@@ -1,6 +1,6 @@
 # University Student Activities Management System
 
-### نظام إدارة أنشطة الكلية
+### CampusFlow
 
 A proposed web platform for managing student communities and faculty activities at **Innovation University — Faculty of Computers and Information Technology (FCIT)**.
 
@@ -277,10 +277,11 @@ Names as listed in the concept document:
 
 | Name | Attribution |
 | --- | --- |
-| أنس عصام محمد — Anas Essam Mohamed | Project owner. |
-| ابراهيم لطفي | Listed project team member. |
-| ماركو مجدي نسيم | Listed project team member. |
-| ابانوب بهائ نبيل | Listed project team member. |
+| Anas Essam Mohamed - 24030042 | Team Leader |
+| Marco Magdy Nessim - 24030037 | Team Member |
+| Abanoub Bahaa Nabil - 24030025 | Team Member |
+| Mohamed Abdou Hussein - 24030030 | Team Member |
+
 
 ---
 
